@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Sekuya&display=swap');
+@import 'tailwindcss';
+@tailwind utilities;
+
+@layer components {
+  .btn {
+    @apply p-2 rounded-xl cursor-pointer bg-gray-600 text-white border ;
+  }
+}
+
+@theme {
+  --font-sekuya: "Sekuya", "system-ui";
+}
